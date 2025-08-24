@@ -1,0 +1,15 @@
+:root {
+  --sp-radius: 1rem;
+}
+
+img { max-width: 100%; height: auto; }
+
+.card { border-radius: var(--sp-radius); }
+
+.navbar-brand { letter-spacing: 0.3px; }
+
+/* För bättre fokusmarkeringar (a11y) */
+:focus-visible { outline: 3px solid #1976d2; outline-offset: 2px; }
+
+/* Minska textbredd på stora skärmar för läsbarhet */
+.lead { max-width: 60ch; }
